@@ -156,6 +156,7 @@ def main():
                 solverType=es["solverType"],           
                 minTime=es["minTime"],                  
                 timeLimit=es["totalTimeLimit"],         
+                memLimit=es["totalVMemLimit"],
                 SRTimeLimit=es["SRTimeLimit"],         
                 initSeed=seed,                       
                 oracleSolver=oracleSolver,              
@@ -176,6 +177,7 @@ def main():
                 favouredSolver=es["favouredSolver"]["name"],
                 favouredSolverFlags=es["favouredSolver"]["solverFlags"],
                 totalTimeLimit=es["baseSolver"]["totalTimeLimit"],
+                totalMemLimit=es["baseSolver"]["totalVMemLimit"],
                 initSeed=seed,
                 baseSolverTranslateScriptPath=es["baseSolver"]["translateScriptPath"],
                 baseSolverCallSolverFunctionName=es["baseSolver"]["solveFunctionName"],
@@ -210,6 +212,7 @@ def main():
                 favouredSolver=es["favouredSolver"]["name"],
                 favouredSolverFlags=es["favouredSolver"]["solverFlags"],
                 totalTimeLimit=es["baseSolver"]["totalTimeLimit"],
+                totalMemLimit=es["baseSolver"]["totalVMemLimit"],
                 initSeed=seed,
             )
 
@@ -230,6 +233,7 @@ def main():
                 solverType=es["solverType"],
                 minTime=es["minTime"],
                 timeLimit=es["totalTimeLimit"],
+                memLimit=es["totalVMemLimit"],
                 initSeed=seed,
                 oracleSolver=oracleSolver,
                 oracleSolverFlags=oracleSolverFlags,
